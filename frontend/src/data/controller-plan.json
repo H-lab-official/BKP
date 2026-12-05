@@ -1,0 +1,1547 @@
+{
+  "taskId": "between-my-lips-2026",
+  "createdAt": "2026-11-24T18:35:21.526Z",
+  "status": "CAPACITY_VALID_RF_DRAFT_REQUIRES_POSITION_REVIEW",
+  "rfReadyForUse": false,
+  "devices": 10178,
+  "capacity": 170,
+  "controllers": [
+    {
+      "id": "CTRL-001",
+      "channel": 45,
+      "devices": 147,
+      "spare": 23,
+      "areas": [
+        "A1"
+      ],
+      "zoneLoads": {
+        "A1": 147
+      },
+      "blockAreas": [
+        "A1"
+      ],
+      "position": {
+        "x": 415,
+        "y": 450.3333333333333
+      }
+    },
+    {
+      "id": "CTRL-002",
+      "channel": 56,
+      "devices": 147,
+      "spare": 23,
+      "areas": [
+        "A1"
+      ],
+      "zoneLoads": {
+        "A1": 147
+      },
+      "blockAreas": [
+        "A1"
+      ],
+      "position": {
+        "x": 415,
+        "y": 481
+      }
+    },
+    {
+      "id": "CTRL-003",
+      "channel": 1,
+      "devices": 147,
+      "spare": 23,
+      "areas": [
+        "A1"
+      ],
+      "zoneLoads": {
+        "A1": 147
+      },
+      "blockAreas": [
+        "A1"
+      ],
+      "position": {
+        "x": 415,
+        "y": 511.6666666666667
+      }
+    },
+    {
+      "id": "CTRL-004",
+      "channel": 32,
+      "devices": 152,
+      "spare": 18,
+      "areas": [
+        "A2"
+      ],
+      "zoneLoads": {
+        "A2": 152
+      },
+      "blockAreas": [
+        "A2"
+      ],
+      "position": {
+        "x": 600,
+        "y": 450.3333333333333
+      }
+    },
+    {
+      "id": "CTRL-005",
+      "channel": 22,
+      "devices": 152,
+      "spare": 18,
+      "areas": [
+        "A2"
+      ],
+      "zoneLoads": {
+        "A2": 152
+      },
+      "blockAreas": [
+        "A2"
+      ],
+      "position": {
+        "x": 600,
+        "y": 481
+      }
+    },
+    {
+      "id": "CTRL-006",
+      "channel": 11,
+      "devices": 151,
+      "spare": 19,
+      "areas": [
+        "A2"
+      ],
+      "zoneLoads": {
+        "A2": 151
+      },
+      "blockAreas": [
+        "A2"
+      ],
+      "position": {
+        "x": 600,
+        "y": 511.6666666666667
+      }
+    },
+    {
+      "id": "CTRL-007",
+      "channel": 54,
+      "devices": 147,
+      "spare": 23,
+      "areas": [
+        "A3"
+      ],
+      "zoneLoads": {
+        "A3": 147
+      },
+      "blockAreas": [
+        "A3"
+      ],
+      "position": {
+        "x": 785,
+        "y": 450.3333333333333
+      }
+    },
+    {
+      "id": "CTRL-008",
+      "channel": 67,
+      "devices": 147,
+      "spare": 23,
+      "areas": [
+        "A3"
+      ],
+      "zoneLoads": {
+        "A3": 147
+      },
+      "blockAreas": [
+        "A3"
+      ],
+      "position": {
+        "x": 785,
+        "y": 481
+      }
+    },
+    {
+      "id": "CTRL-009",
+      "channel": 43,
+      "devices": 147,
+      "spare": 23,
+      "areas": [
+        "A3"
+      ],
+      "zoneLoads": {
+        "A3": 147
+      },
+      "blockAreas": [
+        "A3"
+      ],
+      "position": {
+        "x": 785,
+        "y": 511.6666666666667
+      }
+    },
+    {
+      "id": "CTRL-010",
+      "channel": 59,
+      "devices": 147,
+      "spare": 23,
+      "areas": [
+        "A4"
+      ],
+      "zoneLoads": {
+        "A4": 147
+      },
+      "blockAreas": [
+        "A4"
+      ],
+      "position": {
+        "x": 415,
+        "y": 248.33333333333334
+      }
+    },
+    {
+      "id": "CTRL-011",
+      "channel": 70,
+      "devices": 147,
+      "spare": 23,
+      "areas": [
+        "A4"
+      ],
+      "zoneLoads": {
+        "A4": 147
+      },
+      "blockAreas": [
+        "A4"
+      ],
+      "position": {
+        "x": 415,
+        "y": 279
+      }
+    },
+    {
+      "id": "CTRL-012",
+      "channel": 29,
+      "devices": 147,
+      "spare": 23,
+      "areas": [
+        "A4"
+      ],
+      "zoneLoads": {
+        "A4": 147
+      },
+      "blockAreas": [
+        "A4"
+      ],
+      "position": {
+        "x": 415,
+        "y": 309.6666666666667
+      }
+    },
+    {
+      "id": "CTRL-013",
+      "channel": 48,
+      "devices": 152,
+      "spare": 18,
+      "areas": [
+        "A5"
+      ],
+      "zoneLoads": {
+        "A5": 152
+      },
+      "blockAreas": [
+        "A5"
+      ],
+      "position": {
+        "x": 600,
+        "y": 248.33333333333334
+      }
+    },
+    {
+      "id": "CTRL-014",
+      "channel": 18,
+      "devices": 152,
+      "spare": 18,
+      "areas": [
+        "A5"
+      ],
+      "zoneLoads": {
+        "A5": 152
+      },
+      "blockAreas": [
+        "A5"
+      ],
+      "position": {
+        "x": 600,
+        "y": 279
+      }
+    },
+    {
+      "id": "CTRL-015",
+      "channel": 8,
+      "devices": 151,
+      "spare": 19,
+      "areas": [
+        "A5"
+      ],
+      "zoneLoads": {
+        "A5": 151
+      },
+      "blockAreas": [
+        "A5"
+      ],
+      "position": {
+        "x": 600,
+        "y": 309.6666666666667
+      }
+    },
+    {
+      "id": "CTRL-016",
+      "channel": 62,
+      "devices": 147,
+      "spare": 23,
+      "areas": [
+        "A6"
+      ],
+      "zoneLoads": {
+        "A6": 147
+      },
+      "blockAreas": [
+        "A6"
+      ],
+      "position": {
+        "x": 785,
+        "y": 248.33333333333334
+      }
+    },
+    {
+      "id": "CTRL-017",
+      "channel": 72,
+      "devices": 147,
+      "spare": 23,
+      "areas": [
+        "A6"
+      ],
+      "zoneLoads": {
+        "A6": 147
+      },
+      "blockAreas": [
+        "A6"
+      ],
+      "position": {
+        "x": 785,
+        "y": 279
+      }
+    },
+    {
+      "id": "CTRL-018",
+      "channel": 38,
+      "devices": 147,
+      "spare": 23,
+      "areas": [
+        "A6"
+      ],
+      "zoneLoads": {
+        "A6": 147
+      },
+      "blockAreas": [
+        "A6"
+      ],
+      "position": {
+        "x": 785,
+        "y": 309.6666666666667
+      }
+    },
+    {
+      "id": "CTRL-019",
+      "channel": 23,
+      "devices": 166,
+      "spare": 4,
+      "areas": [
+        "B1",
+        "D1"
+      ],
+      "zoneLoads": {
+        "B1": 120,
+        "D1": 46
+      },
+      "blockAreas": [
+        "B1",
+        "C1",
+        "D1"
+      ],
+      "position": {
+        "x": 265.5,
+        "y": 458
+      }
+    },
+    {
+      "id": "CTRL-020",
+      "channel": 12,
+      "devices": 165,
+      "spare": 5,
+      "areas": [
+        "D1",
+        "B1",
+        "C1"
+      ],
+      "zoneLoads": {
+        "D1": 75,
+        "B1": 30,
+        "C1": 60
+      },
+      "blockAreas": [
+        "B1",
+        "C1",
+        "D1"
+      ],
+      "position": {
+        "x": 265.5,
+        "y": 504
+      }
+    },
+    {
+      "id": "CTRL-021",
+      "channel": 7,
+      "devices": 166,
+      "spare": 4,
+      "areas": [
+        "B2",
+        "D2"
+      ],
+      "zoneLoads": {
+        "B2": 126,
+        "D2": 40
+      },
+      "blockAreas": [
+        "B2",
+        "C2",
+        "D2"
+      ],
+      "position": {
+        "x": 935.5,
+        "y": 458
+      }
+    },
+    {
+      "id": "CTRL-022",
+      "channel": 21,
+      "devices": 165,
+      "spare": 5,
+      "areas": [
+        "B2",
+        "D2",
+        "C2"
+      ],
+      "zoneLoads": {
+        "B2": 24,
+        "D2": 81,
+        "C2": 60
+      },
+      "blockAreas": [
+        "B2",
+        "C2",
+        "D2"
+      ],
+      "position": {
+        "x": 935.5,
+        "y": 504
+      }
+    },
+    {
+      "id": "CTRL-023",
+      "channel": 49,
+      "devices": 166,
+      "spare": 4,
+      "areas": [
+        "B6",
+        "D5"
+      ],
+      "zoneLoads": {
+        "B6": 120,
+        "D5": 46
+      },
+      "blockAreas": [
+        "B6",
+        "C3",
+        "D5"
+      ],
+      "position": {
+        "x": 265.5,
+        "y": 256
+      }
+    },
+    {
+      "id": "CTRL-024",
+      "channel": 13,
+      "devices": 165,
+      "spare": 5,
+      "areas": [
+        "D5",
+        "B6",
+        "C3"
+      ],
+      "zoneLoads": {
+        "D5": 75,
+        "B6": 30,
+        "C3": 60
+      },
+      "blockAreas": [
+        "B6",
+        "C3",
+        "D5"
+      ],
+      "position": {
+        "x": 265.5,
+        "y": 302
+      }
+    },
+    {
+      "id": "CTRL-025",
+      "channel": 51,
+      "devices": 166,
+      "spare": 4,
+      "areas": [
+        "B7",
+        "D6"
+      ],
+      "zoneLoads": {
+        "B7": 126,
+        "D6": 40
+      },
+      "blockAreas": [
+        "B7",
+        "C4",
+        "D6"
+      ],
+      "position": {
+        "x": 935.5,
+        "y": 256
+      }
+    },
+    {
+      "id": "CTRL-026",
+      "channel": 19,
+      "devices": 165,
+      "spare": 5,
+      "areas": [
+        "B7",
+        "D6",
+        "C4"
+      ],
+      "zoneLoads": {
+        "B7": 24,
+        "D6": 81,
+        "C4": 60
+      },
+      "blockAreas": [
+        "B7",
+        "C4",
+        "D6"
+      ],
+      "position": {
+        "x": 935.5,
+        "y": 302
+      }
+    },
+    {
+      "id": "CTRL-027",
+      "channel": 35,
+      "devices": 155,
+      "spare": 15,
+      "areas": [
+        "B3"
+      ],
+      "zoneLoads": {
+        "B3": 155
+      },
+      "blockAreas": [
+        "B3"
+      ],
+      "position": {
+        "x": 415,
+        "y": 563
+      }
+    },
+    {
+      "id": "CTRL-028",
+      "channel": 25,
+      "devices": 155,
+      "spare": 15,
+      "areas": [
+        "B3"
+      ],
+      "zoneLoads": {
+        "B3": 155
+      },
+      "blockAreas": [
+        "B3"
+      ],
+      "position": {
+        "x": 415,
+        "y": 599
+      }
+    },
+    {
+      "id": "CTRL-029",
+      "channel": 68,
+      "devices": 155,
+      "spare": 15,
+      "areas": [
+        "B4"
+      ],
+      "zoneLoads": {
+        "B4": 155
+      },
+      "blockAreas": [
+        "B4"
+      ],
+      "position": {
+        "x": 600,
+        "y": 563
+      }
+    },
+    {
+      "id": "CTRL-030",
+      "channel": 57,
+      "devices": 155,
+      "spare": 15,
+      "areas": [
+        "B4"
+      ],
+      "zoneLoads": {
+        "B4": 155
+      },
+      "blockAreas": [
+        "B4"
+      ],
+      "position": {
+        "x": 600,
+        "y": 599
+      }
+    },
+    {
+      "id": "CTRL-031",
+      "channel": 33,
+      "devices": 155,
+      "spare": 15,
+      "areas": [
+        "B5"
+      ],
+      "zoneLoads": {
+        "B5": 155
+      },
+      "blockAreas": [
+        "B5"
+      ],
+      "position": {
+        "x": 785,
+        "y": 563
+      }
+    },
+    {
+      "id": "CTRL-032",
+      "channel": 9,
+      "devices": 155,
+      "spare": 15,
+      "areas": [
+        "B5"
+      ],
+      "zoneLoads": {
+        "B5": 155
+      },
+      "blockAreas": [
+        "B5"
+      ],
+      "position": {
+        "x": 785,
+        "y": 599
+      }
+    },
+    {
+      "id": "CTRL-033",
+      "channel": 14,
+      "devices": 155,
+      "spare": 15,
+      "areas": [
+        "B8"
+      ],
+      "zoneLoads": {
+        "B8": 155
+      },
+      "blockAreas": [
+        "B8"
+      ],
+      "position": {
+        "x": 415,
+        "y": 161
+      }
+    },
+    {
+      "id": "CTRL-034",
+      "channel": 3,
+      "devices": 155,
+      "spare": 15,
+      "areas": [
+        "B8"
+      ],
+      "zoneLoads": {
+        "B8": 155
+      },
+      "blockAreas": [
+        "B8"
+      ],
+      "position": {
+        "x": 415,
+        "y": 197
+      }
+    },
+    {
+      "id": "CTRL-035",
+      "channel": 66,
+      "devices": 155,
+      "spare": 15,
+      "areas": [
+        "B9"
+      ],
+      "zoneLoads": {
+        "B9": 155
+      },
+      "blockAreas": [
+        "B9"
+      ],
+      "position": {
+        "x": 600,
+        "y": 161
+      }
+    },
+    {
+      "id": "CTRL-036",
+      "channel": 28,
+      "devices": 155,
+      "spare": 15,
+      "areas": [
+        "B9"
+      ],
+      "zoneLoads": {
+        "B9": 155
+      },
+      "blockAreas": [
+        "B9"
+      ],
+      "position": {
+        "x": 600,
+        "y": 197
+      }
+    },
+    {
+      "id": "CTRL-037",
+      "channel": 16,
+      "devices": 155,
+      "spare": 15,
+      "areas": [
+        "B10"
+      ],
+      "zoneLoads": {
+        "B10": 155
+      },
+      "blockAreas": [
+        "B10"
+      ],
+      "position": {
+        "x": 785,
+        "y": 161
+      }
+    },
+    {
+      "id": "CTRL-038",
+      "channel": 2,
+      "devices": 155,
+      "spare": 15,
+      "areas": [
+        "B10"
+      ],
+      "zoneLoads": {
+        "B10": 155
+      },
+      "blockAreas": [
+        "B10"
+      ],
+      "position": {
+        "x": 785,
+        "y": 197
+      }
+    },
+    {
+      "id": "CTRL-039",
+      "channel": 58,
+      "devices": 155,
+      "spare": 15,
+      "areas": [
+        "D3"
+      ],
+      "zoneLoads": {
+        "D3": 155
+      },
+      "blockAreas": [
+        "D3",
+        "E1"
+      ],
+      "position": {
+        "x": 226,
+        "y": 563
+      }
+    },
+    {
+      "id": "CTRL-040",
+      "channel": 46,
+      "devices": 155,
+      "spare": 15,
+      "areas": [
+        "D3",
+        "E1"
+      ],
+      "zoneLoads": {
+        "D3": 31,
+        "E1": 124
+      },
+      "blockAreas": [
+        "D3",
+        "E1"
+      ],
+      "position": {
+        "x": 226,
+        "y": 599
+      }
+    },
+    {
+      "id": "CTRL-041",
+      "channel": 64,
+      "devices": 155,
+      "spare": 15,
+      "areas": [
+        "D4"
+      ],
+      "zoneLoads": {
+        "D4": 155
+      },
+      "blockAreas": [
+        "D4",
+        "E2"
+      ],
+      "position": {
+        "x": 974,
+        "y": 563
+      }
+    },
+    {
+      "id": "CTRL-042",
+      "channel": 44,
+      "devices": 155,
+      "spare": 15,
+      "areas": [
+        "D4",
+        "E2"
+      ],
+      "zoneLoads": {
+        "D4": 31,
+        "E2": 124
+      },
+      "blockAreas": [
+        "D4",
+        "E2"
+      ],
+      "position": {
+        "x": 974,
+        "y": 599
+      }
+    },
+    {
+      "id": "CTRL-043",
+      "channel": 65,
+      "devices": 155,
+      "spare": 15,
+      "areas": [
+        "D7"
+      ],
+      "zoneLoads": {
+        "D7": 155
+      },
+      "blockAreas": [
+        "D7",
+        "E6"
+      ],
+      "position": {
+        "x": 226,
+        "y": 161
+      }
+    },
+    {
+      "id": "CTRL-044",
+      "channel": 39,
+      "devices": 155,
+      "spare": 15,
+      "areas": [
+        "D7",
+        "E6"
+      ],
+      "zoneLoads": {
+        "D7": 31,
+        "E6": 124
+      },
+      "blockAreas": [
+        "D7",
+        "E6"
+      ],
+      "position": {
+        "x": 226,
+        "y": 197
+      }
+    },
+    {
+      "id": "CTRL-045",
+      "channel": 31,
+      "devices": 155,
+      "spare": 15,
+      "areas": [
+        "D8"
+      ],
+      "zoneLoads": {
+        "D8": 155
+      },
+      "blockAreas": [
+        "D8",
+        "E7"
+      ],
+      "position": {
+        "x": 974,
+        "y": 161
+      }
+    },
+    {
+      "id": "CTRL-046",
+      "channel": 41,
+      "devices": 155,
+      "spare": 15,
+      "areas": [
+        "D8",
+        "E7"
+      ],
+      "zoneLoads": {
+        "D8": 31,
+        "E7": 124
+      },
+      "blockAreas": [
+        "D8",
+        "E7"
+      ],
+      "position": {
+        "x": 974,
+        "y": 197
+      }
+    },
+    {
+      "id": "CTRL-047",
+      "channel": 71,
+      "devices": 120,
+      "spare": 50,
+      "areas": [
+        "E3"
+      ],
+      "zoneLoads": {
+        "E3": 120
+      },
+      "blockAreas": [
+        "E3",
+        "F3",
+        "G3"
+      ],
+      "position": {
+        "x": 415,
+        "y": 663.8333333333334
+      }
+    },
+    {
+      "id": "CTRL-048",
+      "channel": 55,
+      "devices": 120,
+      "spare": 50,
+      "areas": [
+        "E3",
+        "F3"
+      ],
+      "zoneLoads": {
+        "E3": 24,
+        "F3": 96
+      },
+      "blockAreas": [
+        "E3",
+        "F3",
+        "G3"
+      ],
+      "position": {
+        "x": 415,
+        "y": 691.5
+      }
+    },
+    {
+      "id": "CTRL-049",
+      "channel": 6,
+      "devices": 120,
+      "spare": 50,
+      "areas": [
+        "F3",
+        "G3"
+      ],
+      "zoneLoads": {
+        "F3": 48,
+        "G3": 72
+      },
+      "blockAreas": [
+        "E3",
+        "F3",
+        "G3"
+      ],
+      "position": {
+        "x": 415,
+        "y": 719.1666666666666
+      }
+    },
+    {
+      "id": "CTRL-050",
+      "channel": 40,
+      "devices": 140,
+      "spare": 30,
+      "areas": [
+        "E4",
+        "F4"
+      ],
+      "zoneLoads": {
+        "E4": 112,
+        "F4": 28
+      },
+      "blockAreas": [
+        "E4",
+        "F4",
+        "G4"
+      ],
+      "position": {
+        "x": 600,
+        "y": 670.75
+      }
+    },
+    {
+      "id": "CTRL-051",
+      "channel": 30,
+      "devices": 140,
+      "spare": 30,
+      "areas": [
+        "F4",
+        "G4"
+      ],
+      "zoneLoads": {
+        "F4": 84,
+        "G4": 56
+      },
+      "blockAreas": [
+        "E4",
+        "F4",
+        "G4"
+      ],
+      "position": {
+        "x": 600,
+        "y": 712.25
+      }
+    },
+    {
+      "id": "CTRL-052",
+      "channel": 20,
+      "devices": 120,
+      "spare": 50,
+      "areas": [
+        "E5"
+      ],
+      "zoneLoads": {
+        "E5": 120
+      },
+      "blockAreas": [
+        "E5",
+        "F5",
+        "G5"
+      ],
+      "position": {
+        "x": 785,
+        "y": 663.8333333333334
+      }
+    },
+    {
+      "id": "CTRL-053",
+      "channel": 63,
+      "devices": 120,
+      "spare": 50,
+      "areas": [
+        "E5",
+        "F5"
+      ],
+      "zoneLoads": {
+        "E5": 24,
+        "F5": 96
+      },
+      "blockAreas": [
+        "E5",
+        "F5",
+        "G5"
+      ],
+      "position": {
+        "x": 785,
+        "y": 691.5
+      }
+    },
+    {
+      "id": "CTRL-054",
+      "channel": 52,
+      "devices": 120,
+      "spare": 50,
+      "areas": [
+        "F5",
+        "G5"
+      ],
+      "zoneLoads": {
+        "F5": 48,
+        "G5": 72
+      },
+      "blockAreas": [
+        "E5",
+        "F5",
+        "G5"
+      ],
+      "position": {
+        "x": 785,
+        "y": 719.1666666666666
+      }
+    },
+    {
+      "id": "CTRL-055",
+      "channel": 60,
+      "devices": 120,
+      "spare": 50,
+      "areas": [
+        "E8"
+      ],
+      "zoneLoads": {
+        "E8": 120
+      },
+      "blockAreas": [
+        "E8",
+        "F8",
+        "G8"
+      ],
+      "position": {
+        "x": 410,
+        "y": 43.833333333333336
+      }
+    },
+    {
+      "id": "CTRL-056",
+      "channel": 47,
+      "devices": 120,
+      "spare": 50,
+      "areas": [
+        "E8",
+        "F8"
+      ],
+      "zoneLoads": {
+        "E8": 24,
+        "F8": 96
+      },
+      "blockAreas": [
+        "E8",
+        "F8",
+        "G8"
+      ],
+      "position": {
+        "x": 410,
+        "y": 71.5
+      }
+    },
+    {
+      "id": "CTRL-057",
+      "channel": 37,
+      "devices": 120,
+      "spare": 50,
+      "areas": [
+        "F8",
+        "G8"
+      ],
+      "zoneLoads": {
+        "F8": 48,
+        "G8": 72
+      },
+      "blockAreas": [
+        "E8",
+        "F8",
+        "G8"
+      ],
+      "position": {
+        "x": 410,
+        "y": 99.16666666666667
+      }
+    },
+    {
+      "id": "CTRL-058",
+      "channel": 69,
+      "devices": 120,
+      "spare": 50,
+      "areas": [
+        "E9"
+      ],
+      "zoneLoads": {
+        "E9": 120
+      },
+      "blockAreas": [
+        "E9",
+        "F9",
+        "G9"
+      ],
+      "position": {
+        "x": 780,
+        "y": 43.833333333333336
+      }
+    },
+    {
+      "id": "CTRL-059",
+      "channel": 50,
+      "devices": 120,
+      "spare": 50,
+      "areas": [
+        "E9",
+        "F9"
+      ],
+      "zoneLoads": {
+        "E9": 24,
+        "F9": 96
+      },
+      "blockAreas": [
+        "E9",
+        "F9",
+        "G9"
+      ],
+      "position": {
+        "x": 780,
+        "y": 71.5
+      }
+    },
+    {
+      "id": "CTRL-060",
+      "channel": 26,
+      "devices": 120,
+      "spare": 50,
+      "areas": [
+        "F9",
+        "G9"
+      ],
+      "zoneLoads": {
+        "F9": 48,
+        "G9": 72
+      },
+      "blockAreas": [
+        "E9",
+        "F9",
+        "G9"
+      ],
+      "position": {
+        "x": 780,
+        "y": 99.16666666666667
+      }
+    },
+    {
+      "id": "CTRL-061",
+      "channel": 24,
+      "devices": 160,
+      "spare": 10,
+      "areas": [
+        "F1",
+        "G1"
+      ],
+      "zoneLoads": {
+        "F1": 128,
+        "G1": 32
+      },
+      "blockAreas": [
+        "F1",
+        "G1",
+        "H1"
+      ],
+      "position": {
+        "x": 226,
+        "y": 670.75
+      }
+    },
+    {
+      "id": "CTRL-062",
+      "channel": 36,
+      "devices": 160,
+      "spare": 10,
+      "areas": [
+        "G1",
+        "H1"
+      ],
+      "zoneLoads": {
+        "G1": 96,
+        "H1": 64
+      },
+      "blockAreas": [
+        "F1",
+        "G1",
+        "H1"
+      ],
+      "position": {
+        "x": 226,
+        "y": 712.25
+      }
+    },
+    {
+      "id": "CTRL-063",
+      "channel": 10,
+      "devices": 160,
+      "spare": 10,
+      "areas": [
+        "F2",
+        "G2"
+      ],
+      "zoneLoads": {
+        "F2": 128,
+        "G2": 32
+      },
+      "blockAreas": [
+        "F2",
+        "G2",
+        "H2"
+      ],
+      "position": {
+        "x": 974,
+        "y": 670.75
+      }
+    },
+    {
+      "id": "CTRL-064",
+      "channel": 34,
+      "devices": 160,
+      "spare": 10,
+      "areas": [
+        "G2",
+        "H2"
+      ],
+      "zoneLoads": {
+        "G2": 96,
+        "H2": 64
+      },
+      "blockAreas": [
+        "F2",
+        "G2",
+        "H2"
+      ],
+      "position": {
+        "x": 974,
+        "y": 712.25
+      }
+    },
+    {
+      "id": "CTRL-065",
+      "channel": 17,
+      "devices": 120,
+      "spare": 50,
+      "areas": [
+        "F6"
+      ],
+      "zoneLoads": {
+        "F6": 120
+      },
+      "blockAreas": [
+        "F6",
+        "G6",
+        "H3"
+      ],
+      "position": {
+        "x": 226,
+        "y": 43.833333333333336
+      }
+    },
+    {
+      "id": "CTRL-066",
+      "channel": 27,
+      "devices": 120,
+      "spare": 50,
+      "areas": [
+        "F6",
+        "G6"
+      ],
+      "zoneLoads": {
+        "F6": 24,
+        "G6": 96
+      },
+      "blockAreas": [
+        "F6",
+        "G6",
+        "H3"
+      ],
+      "position": {
+        "x": 226,
+        "y": 71.5
+      }
+    },
+    {
+      "id": "CTRL-067",
+      "channel": 4,
+      "devices": 120,
+      "spare": 50,
+      "areas": [
+        "G6",
+        "H3"
+      ],
+      "zoneLoads": {
+        "G6": 48,
+        "H3": 72
+      },
+      "blockAreas": [
+        "F6",
+        "G6",
+        "H3"
+      ],
+      "position": {
+        "x": 226,
+        "y": 99.16666666666667
+      }
+    },
+    {
+      "id": "CTRL-068",
+      "channel": 15,
+      "devices": 120,
+      "spare": 50,
+      "areas": [
+        "F7"
+      ],
+      "zoneLoads": {
+        "F7": 120
+      },
+      "blockAreas": [
+        "F7",
+        "G7",
+        "H4"
+      ],
+      "position": {
+        "x": 974,
+        "y": 43.833333333333336
+      }
+    },
+    {
+      "id": "CTRL-069",
+      "channel": 5,
+      "devices": 120,
+      "spare": 50,
+      "areas": [
+        "F7",
+        "G7"
+      ],
+      "zoneLoads": {
+        "F7": 24,
+        "G7": 96
+      },
+      "blockAreas": [
+        "F7",
+        "G7",
+        "H4"
+      ],
+      "position": {
+        "x": 974,
+        "y": 71.5
+      }
+    },
+    {
+      "id": "CTRL-070",
+      "channel": 61,
+      "devices": 120,
+      "spare": 50,
+      "areas": [
+        "G7",
+        "H4"
+      ],
+      "zoneLoads": {
+        "G7": 48,
+        "H4": 72
+      },
+      "blockAreas": [
+        "F7",
+        "G7",
+        "H4"
+      ],
+      "position": {
+        "x": 974,
+        "y": 99.16666666666667
+      }
+    }
+  ],
+  "risks": [],
+  "sourceVersions": {
+    "A1": 62,
+    "A2": 63,
+    "A3": 64,
+    "A4": 65,
+    "A5": 66,
+    "A6": 67,
+    "B1": 68,
+    "B2": 69,
+    "B3": 70,
+    "B4": 71,
+    "B5": 72,
+    "B6": 73,
+    "B7": 74,
+    "B8": 75,
+    "B9": 76,
+    "B10": 77,
+    "C1": 78,
+    "C2": 79,
+    "C3": 80,
+    "C4": 81,
+    "D1": 82,
+    "D2": 83,
+    "D3": 84,
+    "D4": 85,
+    "D5": 86,
+    "D6": 87,
+    "D7": 88,
+    "D8": 89,
+    "E1": 90,
+    "E2": 91,
+    "E3": 92,
+    "E4": 93,
+    "E5": 94,
+    "E6": 95,
+    "E7": 96,
+    "E8": 97,
+    "E9": 98,
+    "F1": 99,
+    "F2": 100,
+    "F3": 101,
+    "F4": 102,
+    "F5": 103,
+    "F6": 104,
+    "F7": 105,
+    "F8": 106,
+    "F9": 107,
+    "G1": 108,
+    "G2": 109,
+    "G3": 110,
+    "G4": 111,
+    "G5": 112,
+    "G6": 113,
+    "G7": 114,
+    "G8": 115,
+    "G9": 116,
+    "H1": 117,
+    "H2": 118,
+    "H3": 119,
+    "H4": 120
+  },
+  "positionNote": "ตำแหน่งร่างกระจายตามบล็อก ไม่ใช่จุดติดตั้งจริงหรือระยะ RF",
+  "minimumGap": 10,
+  "targetGap": 16,
+  "minChannel": 1,
+  "maxChannel": 72
+}

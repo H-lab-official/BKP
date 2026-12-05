@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>เข้าสู่ระบบ — Seat Collab</title><link rel="stylesheet" href="/css/auth.css"></head>
+<body><main class="login-wrap"><section class="login-card"><div class="brand">SEAT COLLAB</div><h1 id="title">เข้าสู่ระบบ</h1><p class="muted" id="description">เข้าสู่พื้นที่จัดการที่นั่ง พร้อมประวัติการแก้ไขของแต่ละบัญชี</p>
+<form id="loginForm"><div id="displayField" hidden><label for="displayName">ชื่อที่แสดง</label><input id="displayName" maxlength="100" autocomplete="name"></div>
+<label for="username">ชื่อบัญชี</label><input id="username" name="username" required minlength="3" maxlength="64" pattern="[a-zA-Z0-9_.\-]{3,64}" autocomplete="username" placeholder="เช่น seat.admin">
+<label for="password">รหัสผ่าน</label><input id="password" name="password" type="password" required maxlength="128" autocomplete="current-password">
+<div id="confirmField" hidden><label for="confirmPassword">ยืนยันรหัสผ่าน</label><input id="confirmPassword" type="password" maxlength="128" autocomplete="new-password"></div>
+<button id="submit" class="primary" disabled>กำลังตรวจสอบ…</button><div id="message" class="message" role="alert"></div></form>
+<small>การแก้ไขและการกู้คืนจะบันทึกชื่อบัญชีและเวลาไว้ในระบบ</small></section></main><script type="module" src="/js/login.js"></script></body></html>

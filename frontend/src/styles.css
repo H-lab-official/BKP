@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+.venue-plan[data-presentation="true"]
+  > :not([data-venue-canvas]):not([data-presentation-controls]) {
+  display: none !important;
+}
+.controller-marker {
+  outline: none;
+}
+.controller-marker:hover rect,
+.controller-marker:focus-visible rect {
+  stroke: white;
+  stroke-width: 3;
+}
+.venue-zone {
+  cursor: pointer;
+  outline: none;
+}
+.venue-zone rect {
+  transition:
+    filter 150ms,
+    stroke-width 150ms;
+}
+.venue-zone:hover rect,
+.venue-zone:focus-visible rect {
+  filter: brightness(1.15);
+  stroke: #fff;
+  stroke-width: 3;
+}
+.venue-zone-missing {
+  cursor: default;
+}
+@theme {
+  --font-sans: "Segoe UI", Tahoma, sans-serif;
+}
+@layer base {
+  :root {
+    color-scheme: dark;
+    font-family: var(--font-sans);
+    background: #101521;
+    color: #e5eaf3;
+  }
+  body {
+    margin: 0;
+    font-size: 14px;
+  }
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    -webkit-tap-highlight-color: transparent;
+  }
+  button,
+  a {
+    touch-action: manipulation;
+  }
+  button {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+    opacity: 0.45;
+  }
+  input,
+  select,
+  textarea {
+    @apply min-w-0 rounded-lg border border-slate-700/70 bg-slate-950/50 px-3 py-2 text-sm text-slate-100 outline-none transition focus:border-amber-300/70 focus:ring-2 focus:ring-amber-300/10;
+  }
+  input[type="checkbox"] {
+    @apply size-4 accent-amber-300;
+  }
+  a:focus-visible,
+  button:focus-visible {
+    @apply outline-2 outline-offset-2 outline-amber-300;
+  }
+  table {
+    @apply w-full border-collapse text-left text-sm;
+  }
+  th {
+    @apply whitespace-nowrap border-b border-slate-700/60 px-4 py-3 text-xs font-medium text-slate-500;
+  }
+  td {
+    @apply border-b border-slate-800 px-4 py-4 align-top;
+  }
+  pre {
+    @apply overflow-auto whitespace-pre-wrap break-all rounded-xl border border-slate-800 bg-slate-950/60 p-4 text-xs leading-relaxed text-slate-400;
+  }
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+@layer components {
+  .btn {
+    @apply inline-flex shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-lg border px-3 py-2 text-xs font-medium transition;
+  }
+  .btn-default {
+    @apply border-slate-700/70 bg-slate-800/70 text-slate-200 hover:border-slate-500 hover:bg-slate-700;
+  }
+  .btn-primary {
+    @apply border-amber-300 bg-amber-300 text-slate-950 hover:border-amber-200 hover:bg-amber-200;
+  }
+  .btn-danger {
+    @apply border-rose-500/30 bg-rose-500/5 text-rose-300 hover:bg-rose-500/15;
+  }
+  .btn-ghost {
+    @apply border-transparent bg-transparent text-slate-400 hover:bg-slate-800 hover:text-slate-100;
+  }
+  .panel {
+    @apply rounded-2xl border border-slate-700/50 bg-[#171e2d] p-6;
+  }
+  .pill {
+    @apply inline-flex items-center gap-1.5 rounded-md border border-slate-700/70 px-2 py-1 text-[10px] text-slate-400;
+  }
+  .modal {
+    @apply m-auto max-h-[90dvh] w-[calc(100%-32px)] overflow-auto rounded-2xl border border-slate-600/60 bg-[#192132] p-6 text-slate-100 shadow-2xl;
+  }
+  .modal::backdrop {
+    background: #060a13cc;
+    backdrop-filter: blur(5px);
+  }
+  .section-title {
+    @apply mb-4 text-sm font-semibold text-slate-200;
+  }
+}

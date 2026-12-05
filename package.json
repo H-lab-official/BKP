@@ -1,18 +1,36 @@
 {
   "name": "seat-collab",
-  "version": "1.0.0",
-  "description": "Seat Zone Collaboration System - Multi-user zone editing with PostgreSQL",
-  "main": "server.js",
+  "version": "2.0.0",
+  "description": "Collaborative seat workspace — React, TypeScript, Tailwind, Rust, SeaORM and PostgreSQL",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node --watch server.js"
+    "start": "cargo run --manifest-path backend/Cargo.toml",
+    "dev": "concurrently -k -n api,web \"cargo run --manifest-path backend/Cargo.toml\" \"vite --config vite.config.mts\"",
+    "dev:web": "vite --config vite.config.mts",
+    "build": "tsc --noEmit && vite build --config vite.config.mts",
+    "build:backend": "cargo build --release --manifest-path backend/Cargo.toml",
+    "typecheck": "tsc --noEmit",
+    "test": "cargo build --manifest-path backend/Cargo.toml && cargo test --manifest-path backend/Cargo.toml && node --test tests/*.test.js tests/*.test.mjs"
   },
   "dependencies": {
-    "dotenv": "^16.4.0",
-    "express": "^4.21.0",
-    "pg": "^8.13.0"
+    "lucide-react": "^1.79.0",
+    "pdf-lib": "^1.17.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "supertest": "^7.2.2"
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "concurrently": "^10.0.7",
+    "dotenv": "^16.4.0",
+    "express": "^4.21.0",
+    "pg": "^8.13.0",
+    "prettier": "^3.10.1",
+    "supertest": "^7.2.2",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
   }
 }

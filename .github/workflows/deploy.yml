@@ -49,13 +49,18 @@ jobs:
             fi
             
             echo ">>> Installing dependencies..."
-            npm ci --omit=dev
+            npm ci
+            npm run build
+            export PATH="$HOME/.cargo/bin:$PATH"
+            command -v cargo >/dev/null || { echo "Install Rust stable on the VPS before deployment"; exit 1; }
+            cargo build --locked --release --manifest-path backend/Cargo.toml
             
             echo ">>> Ensuring PM2 is installed..."
             command -v pm2 &> /dev/null || sudo npm install -g pm2
             
             echo ">>> Restarting with PM2..."
-            pm2 restart seat-collab 2>/dev/null || pm2 start server.js --name seat-collab
+            pm2 delete seat-collab 2>/dev/null || true
+            pm2 start ecosystem.config.cjs
             pm2 save
             
             echo ">>> Deploy completed successfully!"

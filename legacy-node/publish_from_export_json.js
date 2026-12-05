@@ -4,7 +4,7 @@ const fs = require('fs');
 const path = require('path');
 
 // ใช้ค่าเดียวกับ server.js
-const API_BASE = process.env.API_BASE_URL || 'https://api.bklightstick.bkppentertainment.com/event';
+const API_BASE = process.env.API_BASE_URL || 'https://pplightstick.bkppentertainment.com/api';
 
 async function main() {
   const [, , fileArg, targetSeatIdArg] = process.argv;
@@ -43,6 +43,17 @@ async function main() {
   const maxChannel = parseInt(payload.maxChannel) || 2;
   const model = payload.model || null;
 
+  // ดึงข้อมูล seat เดิมจาก API เพื่อคง metadata (image, brunItems, model, idCount) ไม่ให้ถูกทับ
+  let current = null;
+  try {
+    const curRes = await fetch(`${API_BASE}/seat/getOne?id=${encodeURIComponent(targetSeatId)}`, {
+      headers: { 'languagecode': 'en' },
+    });
+    if (curRes.ok) current = await curRes.json();
+  } catch (e) {
+    console.warn('[PUBLISH-FROM-FILE] ดึงข้อมูล seat เดิมไม่สำเร็จ:', e.message);
+  }
+
   // แปลงรูปแบบ zones -> zoning body ตามที่ server.js ใช้ใน /api/publish
   const zoning = zones.map((zd, idx) => {
     const zoneId = (zd.model && zd.model.ID) ? zd.model.ID : 0;
@@ -60,6 +71,18 @@ async function main() {
         idIndex: item.idIndex ?? 0,
       }));
 
+    let channelsString = '[]';
+    let channels = [];
+    if (zd.channelsString && typeof zd.channelsString === 'string' && zd.channelsString !== '[]') {
+      channelsString = zd.channelsString;
+      try { channels = JSON.parse(zd.channelsString) || []; } catch (e) { channels = []; }
+    } else if (Array.isArray(zd.channels) && zd.channels.length > 0) {
+      channels = zd.channels;
+      channelsString = JSON.stringify(channels);
+    }
+
+    const ignoredPixelIds = new Set(items.filter(i => i.ignore).map(i => i.pixelId));
+
     return {
       ...(zd.model ? { model: zd.model } : {}),
       area: (zd.area || '').toUpperCase(),
@@ -68,8 +91,10 @@ async function main() {
       column: parseInt(zd.column) || 0,
       burnId: parseInt(zd.burnId) || 0,
       order: idx,
-      channelCount: parseInt(zd.channelCount) || 0,
-      channelsString: JSON.stringify(zd.channels || []),
+      seatCount: items.filter(i => !i.ignore).length,
+      idCount: items.length - ignoredPixelIds.size,
+      channelCount: parseInt(zd.channelCount) || channels.length,
+      channelsString,
       items,
     };
   });
@@ -79,17 +104,21 @@ async function main() {
     totalSeats += z.items.filter(i => !i.ignore).length;
   });
 
+  const allItems = zoning.flatMap(z => z.items);
+  const ignoredIds = new Set(allItems.filter(i => i.ignore).map(i => i.pixelId));
+  const computedIdCount = allItems.length - ignoredIds.size;
+
   const requestBody = {
-    ID: targetSeatId,
+    ID: parseInt(targetSeatId) || 0,
     seatCount: totalSeats,
-    idCount: 0,
+    idCount: (current && Number.isFinite(current.idCount)) ? current.idCount : computedIdCount,
     zoning,
-    brunCount: 1,
-    image: '',
-    name,
-    model,
-    brunItems: JSON.stringify([{ value: 1, title: 'A1' }]),
-    maxChannel,
+    brunCount: current?.brunCount || 1,
+    image: current?.image || '',
+    name: name || current?.name || '',
+    model: model || current?.model || null,
+    brunItems: current?.brunItems || JSON.stringify([{ value: 1, title: 'A1' }]),
+    maxChannel: maxChannel > 0 ? maxChannel : (current?.maxChannel || 2),
   };
 
   console.log(`[PUBLISH-FROM-FILE] Sending ${zoning.length} zones, ${totalSeats} seats to ${API_BASE}/seat/save`);

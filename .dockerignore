@@ -1,0 +1,14 @@
+.git
+.claude
+.env
+.env.*
+node_modules
+backend/target
+dist
+deliverables
+legacy-node
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+*.log

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seat Collab — Seat Numbering Workspace</title>
+    <link rel="stylesheet" href="/css/app.css" />
+</head>
+
+<body>
+    <!-- ============ TOP BAR ============ -->
+    <header class="topbar">
+        <div class="topbar-scroll">
+            <div class="brand" title="Seat Numbering Workspace">Seat Collab</div>
+
+            <div class="field">
+                <label>Seat ID</label>
+                <input id="seatId" type="text" value="6" style="width:64px" />
+            </div>
+            <div class="field">
+                <label>Seat Name</label>
+                <input id="seatName" type="text" placeholder="Concert Hall A" style="width:130px" />
+            </div>
+            <div class="field">
+                <label>ผู้ใช้</label>
+                <input id="userName" type="text" readonly title="บัญชีที่เข้าสู่ระบบ" style="width:92px" />
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="seg" id="viewToggle">
+                <button data-view="overview" class="on">ภาพรวม</button>
+                <button data-view="zone">ทีละ Zone</button>
+            </div>
+
+            <div class="divider"></div>
+
+            <button class="btn" id="btnLoadApi" title="โหลดข้อมูล seat จาก API">โหลด API</button>
+            <button class="btn" id="btnImportPixel" title="Import โซนจาก Pixel Registration API">Import Pixel</button>
+            <button class="btn" id="btnPush" title="คัดลอกโซนจาก Seat A ไป Seat B">Push A→B</button>
+            <button class="btn" id="btnPreview" title="ดู payload ที่จะส่งขึ้น API (ยังไม่ส่งจริง)">Preview</button>
+            <button class="btn gold" id="btnPublish" title="เขียนข้อมูลขึ้น API จริง">Publish</button>
+        </div>
+
+        <div class="topbar-fixed">
+            <div class="presence" id="presence"></div>
+            <div class="conn" id="conn"><span class="led"></span><span id="connText">เชื่อมต่อ…</span></div>
+            <button class="btn sm ghost" id="btnToggleLog">Log</button>
+            <a class="btn sm" href="/account.html" style="text-decoration:none">บัญชี / ประวัติ</a>
+            <button class="btn sm ghost" id="btnLogout">ออก</button>
+        </div>
+    </header>
+
+    <!-- ============ LAYOUT ============ -->
+    <div class="layout">
+        <!-- Sidebar: zones -->
+        <aside class="sidebar">
+            <div class="panel-head">
+                <span>Zones</span>
+                <span class="grow"></span>
+                <button class="btn sm" id="btnAddZone">+ Zone</button>
+            </div>
+            <div class="zone-list" id="zoneList"></div>
+            <div class="panel-head" style="border-top:1px solid var(--line-soft)">
+                <span>ตั้งค่าโซน</span>
+            </div>
+            <div class="panel-body" id="zoneSettings">
+                <div class="hint">เลือกโซนจากรายการด้านบนเพื่อแก้ขนาด รูปแบบชื่อที่นั่ง และช่วง Channel</div>
+            </div>
+        </aside>
+
+        <!-- Main content -->
+        <main class="content">
+            <!-- View: overview (all zones) -->
+            <section id="viewOverview" class="view">
+                <div class="toolbar">
+                    <span class="title">ภาพรวมทุก Zone <small id="overviewSub">—</small></span>
+                    <span class="spacer"></span>
+                    <div class="legend">
+                        <span><i style="background:#1b2540"></i>ว่าง</span>
+                        <span><i style="background:#4a3a10"></i>ถูกจอง</span>
+                        <span><i style="background:#2a1620"></i>ตัดออก</span>
+                        <span><i style="background:#7a5cc8"></i>กำลังแก้ (คนอื่น)</span>
+                    </div>
+                    <button class="btn sm" id="btnAutoNumberAll">จัดเลขที่นั่งต่อเนื่องทั้ง Seat</button>
+                </div>
+                <div class="overview" id="overview"></div>
+            </section>
+
+            <!-- View: single zone -->
+            <section id="viewZone" class="view" style="display:none">
+                <div class="toolbar">
+                    <span class="title" id="zoneTitle">—</span>
+                    <span class="spacer"></span>
+                    <div class="seg" id="zoomSeg">
+                        <button data-zoom="16">S</button>
+                        <button data-zoom="24" class="on">M</button>
+                        <button data-zoom="34">L</button>
+                        <button data-zoom="48">XL</button>
+                    </div>
+                    <button class="btn sm" id="btnFit">พอดีจอ</button>
+                    <button class="btn sm" id="btnZoneLabels">สร้างชื่อที่นั่ง</button>
+                    <button class="btn sm" id="btnZoneChannels">จัด Channel</button>
+                    <span class="divider"></span>
+                    <span class="hint" id="selInfo">ยังไม่ได้เลือก</span>
+                </div>
+                <div class="view-wrap">
+                    <div class="grid-viewport" id="gridViewport">
+                        <div class="grid-inner" id="gridInner"></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Inspector -->
+        <aside class="inspector">
+            <div class="panel-head">
+                <span>ตัวตรวจ / แก้ไขกลุ่ม</span>
+            </div>
+            <div id="inspectorBody"></div>
+        </aside>
+    </div>
+
+    <div class="log" id="log"></div>
+    <div id="modalRoot"></div>
+    <div id="toastRoot"></div>
+
+    <script src="/shared/numbering.js"></script>
+    <script type="module" src="/js/main.js"></script>
+</body>
+
+</html>

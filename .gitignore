@@ -1,5 +1,9 @@
 # Dependencies
 node_modules/
+deliverables/
+dist/
+backend/target/
+dmx-lan/__pycache__/
 
 # Environment
 .env

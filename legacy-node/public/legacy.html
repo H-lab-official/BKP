@@ -990,6 +990,17 @@ async function saveAllZonesToDB() {
             const listRes = await fetch('/api/zones?seat_id='+seatId);
             const existingZones = await listRes.json();
             const existing = existingZones.find(x => x.area && x.area.toUpperCase() === z.area.toUpperCase());
+            // API ใหม่ไม่คืน channelsString/channels ของโซนกลับมา -> ถ้าโหลดจาก API แล้วไม่มีค่านี้
+            // ให้คงค่าเดิมใน DB ไว้ (ไม่ทับด้วย [])
+            if (existing && existing.zone_data) {
+                const prev = existing.zone_data;
+                const hasNewChannels = (zoneData.channelsString && zoneData.channelsString !== '[]') || (Array.isArray(zoneData.channels) && zoneData.channels.length > 0);
+                if (!hasNewChannels && prev.channelsString && prev.channelsString !== '[]') {
+                    zoneData.channelsString = prev.channelsString;
+                    try { zoneData.channels = JSON.parse(prev.channelsString) || []; } catch(e) { zoneData.channels = prev.channels || []; }
+                }
+                if (!zoneData.channelCount) zoneData.channelCount = prev.channelCount || (zoneData.channels || []).length;
+            }
             if (existing && existing.zone_data && existing.zone_data.items && existing.zone_data.items.length > 0) {
                 const oldItems = existing.zone_data.items || [];
                 const newItems = z.items || [];
